@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Exim",
+  "description": "Trade intelligence, buyer discovery and smart sourcing platform serving all industries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
